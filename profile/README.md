@@ -8,7 +8,7 @@ Auvallo is a whole-home audio project. Start with [one Kitchen volume change](ht
 | [JavaScript SDK](https://github.com/Auvallo/sdk-js) | Run the JavaScript example with an in-memory transport. |
 | [Home Assistant MQTT](https://github.com/Auvallo/home-assistant-mqtt) | Generate discovery messages and map a Kitchen volume request. |
 
-The SDK and MQTT adapter use Apache-2.0. Developer documentation uses CC BY 4.0. The `community-edition` simulator is in private evaluation pending separate distribution terms.
+The SDK and MQTT adapter use Apache-2.0. Developer documentation uses CC BY 4.0. The `community-edition` simulator remains a private preview under separate terms.
 
 ## Contribute
 
